@@ -14,8 +14,8 @@ Recently updated public projects. Refreshed daily.
 <!-- recent-projects:start -->
 | Project | What it does | Links |
 | --- | --- | --- |
-| [agents-course-zh](https://github.com/cixiangtao/agents-course-zh) | Hugging Face Agents Course 中文译站，跟踪英文课程上游，使用 Astro Starlight 构建。 | [Website](https://cixiangtao.github.io/agents-course-zh/) |
 | [codex-project-chats](https://github.com/cixiangtao/codex-project-chats) | Browse Codex conversations by project and continue in the official Codex sidebar. | — |
+| [agents-course-zh](https://github.com/cixiangtao/agents-course-zh) | Hugging Face Agents Course 中文译站，跟踪英文课程上游，使用 Astro Starlight 构建。 | [Website](https://cixiangtao.github.io/agents-course-zh/) |
 | [codex-coco](https://github.com/cixiangtao/codex-coco) | Codex Coco — a macOS desktop companion for Codex usage, appearance, and menu bar workflows. | — |
 | [nice-use-modal](https://github.com/cixiangtao/nice-use-modal) | A type-safe, headless React modal controller with explicit lifecycle APIs. | [Live demo](https://cixiangtao.github.io/nice-use-modal/) · [npm](https://www.npmjs.com/package/nice-use-modal) |
 | [acer-almanac](https://github.com/cixiangtao/acer-almanac) | A deterministic Chinese almanac workspace with a TypeScript package, Web Component, Chrome extension, and live preview. | [Live demo](https://cixiangtao.github.io/acer-almanac/) · [npm](https://www.npmjs.com/package/acer-almanac) |
