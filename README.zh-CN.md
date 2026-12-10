@@ -14,6 +14,7 @@
 <!-- recent-projects:start -->
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| [hala](https://github.com/cixiangtao/hala) | 暂无简介 | — |
 | [codex-project-chats](https://github.com/cixiangtao/codex-project-chats) | Browse Codex conversations by project and continue in the official Codex sidebar. | — |
 | [agents-course-zh](https://github.com/cixiangtao/agents-course-zh) | Hugging Face Agents Course 中文译站，跟踪英文课程上游，使用 Astro Starlight 构建。 | [网站](https://cixiangtao.github.io/agents-course-zh/) |
 | [codex-coco](https://github.com/cixiangtao/codex-coco) | Codex Coco — a macOS desktop companion for Codex usage, appearance, and menu bar workflows. | — |
@@ -25,5 +26,4 @@
 | [gerrit-cli](https://github.com/cixiangtao/gerrit-cli) | 面向 Gerrit 安装、诊断、同步与送审的安全本地 Git 工作流 CLI | [npm](https://www.npmjs.com/package/@anys/gerrit-cli) |
 | [url-join](https://github.com/cixiangtao/url-join) | 支持空值过滤、协议安全与查询参数的零依赖 TypeScript URL 拼接工具 | [npm](https://www.npmjs.com/package/@anys/url-join) |
 | [sprite-pet](https://github.com/cixiangtao/sprite-pet) | 用于确定性 Canvas 精灵宠物动画的框架无关 TypeScript 运行时 | [演示](https://cixiangtao.github.io/sprite-pet/) · [npm](https://www.npmjs.com/package/sprite-pet) |
-| [vite-plugin-tailwind-merge](https://github.com/cixiangtao/vite-plugin-tailwind-merge) | 在 Vite 转换阶段处理 JSX 静态与动态类名中的 Tailwind CSS 冲突 | [npm](https://www.npmjs.com/package/vite-plugin-tailwind-merge) |
 <!-- recent-projects:end -->
