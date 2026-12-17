@@ -14,12 +14,12 @@
 <!-- recent-projects:start -->
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| [codex-project-chats](https://github.com/cixiangtao/codex-project-chats) | Browse Codex conversations by project and continue in the official Codex sidebar. | — |
 | [codex-coco](https://github.com/cixiangtao/codex-coco) | Codex Coco — a macOS desktop companion for Codex usage, appearance, and menu bar workflows. | — |
 | [sprite-pet](https://github.com/cixiangtao/sprite-pet) | 用于确定性 Canvas 精灵宠物动画的框架无关 TypeScript 运行时 | [演示](https://cixiangtao.github.io/sprite-pet/) · [npm](https://www.npmjs.com/package/sprite-pet) |
 | [vite-plugin-tailwind-merge](https://github.com/cixiangtao/vite-plugin-tailwind-merge) | 在 Vite 转换阶段处理 JSX 静态与动态类名中的 Tailwind CSS 冲突 | [npm](https://www.npmjs.com/package/vite-plugin-tailwind-merge) |
 | [url-join](https://github.com/cixiangtao/url-join) | 支持空值过滤、协议安全与查询参数的零依赖 TypeScript URL 拼接工具 | [npm](https://www.npmjs.com/package/@anys/url-join) |
 | [vite-plugin-locator](https://github.com/cixiangtao/vite-plugin-locator) | 为 Vite 5–8 项目提供一次调用即可完成的 LocatorJS 集成 | [npm](https://www.npmjs.com/package/vite-plugin-locator) |
-| [codex-project-chats](https://github.com/cixiangtao/codex-project-chats) | Browse Codex conversations by project and continue in the official Codex sidebar. | — |
 | [lohu](https://github.com/cixiangtao/lohu) | 暂无简介 | [网站](https://cixiangtao.github.io/lohu/) |
 | [i-calendar](https://github.com/cixiangtao/i-calendar) | i日历：免费无广告的Mac菜单栏日历与网页版，提供农历、节气、黄历和放假调休。 | [网站](https://cixiangtao.github.io/i-calendar/) |
 | [agents-course-zh](https://github.com/cixiangtao/agents-course-zh) | Hugging Face Agents Course 中文译站，跟踪英文课程上游，使用 Astro Starlight 构建。 | [网站](https://cixiangtao.github.io/agents-course-zh/) |
