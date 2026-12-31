@@ -14,10 +14,10 @@
 <!-- recent-projects:start -->
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| [agents-course-zh](https://github.com/cixiangtao/agents-course-zh) | Hugging Face Agents Course 中文译站，跟踪英文课程上游，使用 Astro Starlight 构建。 | [网站](https://cixiangtao.github.io/agents-course-zh/) |
 | [acer-almanac](https://github.com/cixiangtao/acer-almanac) | 包含 TypeScript 包、Web Component、Chrome 扩展与在线演示的确定性老黄历工具集 | [演示](https://cixiangtao.github.io/acer-almanac/) · [npm](https://www.npmjs.com/package/acer-almanac) |
 | [nice-use-modal](https://github.com/cixiangtao/nice-use-modal) | 类型安全、无样式且具有明确 show/hide/destroy 生命周期的 React 模态框控制器 | [演示](https://cixiangtao.github.io/nice-use-modal/) · [npm](https://www.npmjs.com/package/nice-use-modal) |
 | [sticker-ui](https://github.com/cixiangtao/sticker-ui) | 手册贴纸风格的 React 与 Tailwind CSS 组件库和源码 Registry | [预览](https://sticker-ui.cixiangtao.workers.dev/) |
-| [agents-course-zh](https://github.com/cixiangtao/agents-course-zh) | Hugging Face Agents Course 中文译站，跟踪英文课程上游，使用 Astro Starlight 构建。 | [网站](https://cixiangtao.github.io/agents-course-zh/) |
 | [trimunk](https://github.com/cixiangtao/trimunk) | Native disk cleanup and menu bar monitoring for macOS. 轻栗，一款原生 macOS 磁盘清理与菜单栏监控工具。 | [网站](https://cixiangtao.github.io/trimunk/) |
 | [lohu](https://github.com/cixiangtao/lohu) | 暂无简介 | [网站](https://cixiangtao.github.io/lohu/) |
 | [codex-project-chats](https://github.com/cixiangtao/codex-project-chats) | Browse Codex conversations by project and continue in the official Codex sidebar. | — |
